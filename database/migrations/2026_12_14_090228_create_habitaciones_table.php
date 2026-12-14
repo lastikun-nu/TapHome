@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id('id_habitacion');
             $table->foreignId('id_cuenta')->constrained('cuentas', 'id_cuenta')->cascadeOnDelete();
             $table->string('nombre');
-            $table->string('icono')->nullble();
+            $table->string('icono')->nullable();
             $table->string('planta');
             $table->timestamps();
         });
